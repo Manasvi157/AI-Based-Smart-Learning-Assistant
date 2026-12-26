@@ -1,0 +1,45 @@
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f0f4ff;
+    margin: 0;
+    text-align: center;
+    color: #222;
+}
+
+header, footer {
+    background: #4936a5;
+    color: white;
+    padding: 25px;
+}
+
+.container {
+    padding: 20px;
+}
+
+.card {
+    background: white;
+    padding: 20px;
+    margin: 15px auto;
+    max-width: 500px;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px #ccc;
+}
+
+input {
+    padding: 12px;
+    width: 80%;
+    margin: 8px;
+    border: 1px solid #aaa;
+    border-radius: 6px;
+}
+
+button {
+    background: #4936a5;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 7px;
+    cursor: pointer;
+    margin: 5px;
+}
