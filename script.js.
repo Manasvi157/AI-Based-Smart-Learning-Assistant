@@ -1,0 +1,36 @@
+
+function teach() {
+    let topic = document.getElementById("topic").value;
+
+    if (topic.trim() === "") {
+        alert("Please enter a topic!");
+    } else {
+        document.getElementById("answer").innerText =
+        "Let's learn about " + topic +
+        ". Start with basic concepts and practise examples.";
+    }
+}
+
+function check(answer) {
+    if (answer === "HTML") {
+        document.getElementById("result").innerText =
+        "Correct Answer! Well done!";
+    } else {
+        document.getElementById("result").innerText =
+        "Wrong answer. Try again!";
+    }
+}
+
+function addTask() {
+    let task = document.getElementById("task").value;
+
+    if (task.trim() === "") {
+        alert("Please enter a task!");
+    } else {
+        let li = document.createElement("li");
+        li.innerText = task;
+
+        document.getElementById("tasks").appendChild(li);
+        document.getElementById("task").value = "";
+    }
+}
