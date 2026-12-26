@@ -1,0 +1,139 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>SmartLearn AI</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f0f4ff;
+            margin: 0;
+            text-align: center;
+            color: #222;
+        }
+        header {
+            background: #4936a5;
+            color: white;
+            padding: 25px;
+        }
+        .container {
+            padding: 20px;
+        }
+        .card {
+            background: white;
+            padding: 20px;
+            margin: 15px auto;
+            max-width: 500px;
+            border-radius: 12px;
+            box-shadow: 0 2px 8px #ccc;
+        }
+        input {
+            padding: 12px;
+            width: 80%;
+            margin: 8px;
+            border: 1px solid #aaa;
+            border-radius: 6px;
+        }
+        button {
+            background: #4936a5;
+            color: white;
+            border: none;
+            padding: 12px 20px;
+            border-radius: 7px;
+            cursor: pointer;
+            margin: 5px;
+        }
+        footer {
+            background: #4936a5;
+            color: white;
+            padding: 15px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>🎓 SmartLearn AI</h1>
+    <p>Your Personal Smart Learning Assistant</p>
+</header>
+
+<div class="container">
+
+    <div class="card">
+        <h2>📚 Study Tutor</h2>
+        <p>Enter a topic to get a simple explanation.</p>
+        <input id="topic" placeholder="Enter your study topic">
+        <br>
+        <button onclick="teach()">Explain Topic</button>
+        <p id="answer"></p>
+    </div>
+
+    <div class="card">
+        <h2>📝 Practice Quiz</h2>
+        <p>Which language is used to create webpages?</p>
+        <button onclick="check('HTML')">HTML</button>
+        <button onclick="check('Python')">Python</button>
+        <button onclick="check('Java')">Java</button>
+        <p id="result"></p>
+    </div>
+
+    <div class="card">
+        <h2>📅 Study Planner</h2>
+        <input id="task" placeholder="Enter your study task">
+        <br>
+        <button onclick="addTask()">Add Task</button>
+        <ul id="tasks"></ul>
+    </div>
+
+    <div class="card">
+        <h2>💡 Smart Study Tips</h2>
+        <p>1. Make a daily study timetable.</p>
+        <p>2. Take short breaks while studying.</p>
+        <p>3. Practise questions regularly.</p>
+        <p>4. Revise your lessons every day.</p>
+    </div>
+
+</div>
+
+<footer>
+    <p>SmartLearn AI | Quality Education - SDG 4</p>
+</footer>
+
+<script>
+function teach() {
+    let topic = document.getElementById("topic").value;
+    if (topic.trim() === "") {
+        alert("Please enter a topic!");
+    } else {
+        document.getElementById("answer").innerText =
+        "Let's learn about " + topic +
+        ". Start by understanding its basic concepts and practising examples.";
+    }
+}
+
+function check(answer) {
+    if (answer === "HTML") {
+        document.getElementById("result").innerText =
+        "Correct Answer! 🎉";
+    } else {
+        document.getElementById("result").innerText =
+        "Try again! Keep learning.";
+    }
+}
+
+function addTask() {
+    let task = document.getElementById("task").value;
+    if (task.trim() === "") {
+        alert("Please enter a task!");
+    } else {
+        let li = document.createElement("li");
+        li.innerText = task;
+        document.getElementById("tasks").appendChild(li);
+        document.getElementById("task").value = "";
+    }
+}
+</script>
+
+</body>
+</html>
